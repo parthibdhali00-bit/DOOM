@@ -1,0 +1,26 @@
+{
+  "name": "doom-verification",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node --watch backend/server.js",
+    "check": "node --check backend/server.js && node --check backend/resilience.js && node --check backend/evidence.js && node --check backend/gemini.js && node --check backend/verdicts.js && node --check script.js",
+    "test": "node --test backend/tests/*.test.js",
+    "train:ml": "python ml/train.py",
+    "test:ml": "python -m pytest ml/tests -q"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mammoth": "^1.9.0",
+    "multer": "^2.0.2",
+    "pdf-parse": "^1.1.1",
+    "tesseract.js": "^6.0.1",
+    "pg": "^8.13.1"
+  }
+}

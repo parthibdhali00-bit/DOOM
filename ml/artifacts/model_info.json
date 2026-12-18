@@ -1,0 +1,11 @@
+{
+  "status": "not_trained",
+  "mode": "MODEL_NOT_TRAINED",
+  "modelVersion": null,
+  "trainingRows": null,
+  "sourceFile": "WELFake_Dataset.csv",
+  "modelFile": null,
+  "reason": "Training stopped because the supplied CSV failed strict parsing due to malformed quoting / unexpected end of data.",
+  "metricsAvailable": false,
+  "warning": "No genuine model is available. Scikit-learn prediction remains disabled until a valid dataset is supplied and training completes."
+}

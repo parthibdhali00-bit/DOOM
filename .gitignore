@@ -1,0 +1,44 @@
+node_modules/
+.env
+.env.*
+!.env.example
+ml/.venv/
+ml/__pycache__/
+ml/**/__pycache__/
+.pytest_cache/
+*.py[cod]
+*.log
+.DS_Store
+Thumbs.db
+
+# Source datasets and downloaded archives
+ml/data/*.csv
+ml/data/*.zip
+ml/data/Fake.csv
+ml/data/True.csv
+WELFake_Dataset.csv
+*.joblib
+
+# Local Kaggle credentials
+.kaggle/
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Node.js
+node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db

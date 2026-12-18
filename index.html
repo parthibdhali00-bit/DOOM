@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DOOM · Verification Terminal</title>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="mt" x1="0" x2="1"><stop offset="0" stop-color="#2a332d"/><stop offset=".5" stop-color="#5b6a60"/><stop offset="1" stop-color="#1c231f"/></linearGradient>
+<filter id="gl"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<symbol id="sent" viewBox="0 0 200 300">
+<path d="M100 40C40 50 8 140 4 292L196 292C192 140 160 50 100 40Z" fill="#0d1f15" stroke="#1d3b29"/>
+<path d="M100 60C70 120 50 200 40 292M100 60C130 120 150 200 160 292" stroke="#1d3b29" fill="none"/>
+<path d="M62 134L138 134L150 192L50 192Z" fill="#121815" stroke="#3a4a40"/>
+<circle cx="100" cy="160" r="7" fill="var(--vc)" filter="url(#gl)" style="opacity:var(--vis)"/>
+<rect x="50" y="190" width="100" height="10" fill="#12251A"/>
+<g style="transform-origin:56px 140px;transform:rotate(var(--aL));transition:transform .9s cubic-bezier(.3,1.3,.4,1)"><rect x="46" y="138" width="17" height="58" rx="8" fill="url(#mt)" stroke="#0a0d0b"/><rect x="45" y="192" width="19" height="14" rx="6" fill="#2a332d"/></g>
+<g style="transform-origin:144px 140px;transform:rotate(var(--aR));transition:transform .9s cubic-bezier(.3,1.3,.4,1)"><rect x="137" y="138" width="17" height="58" rx="8" fill="url(#mt)" stroke="#0a0d0b"/><rect x="136" y="192" width="19" height="14" rx="6" fill="#2a332d"/></g>
+<ellipse cx="52" cy="138" rx="24" ry="13" fill="#202722" stroke="#4a5a50"/><ellipse cx="148" cy="138" rx="24" ry="13" fill="#202722" stroke="#4a5a50"/>
+<g class="head">
+<path d="M100 12C62 12 44 50 48 96L152 96C156 50 138 12 100 12Z" fill="#12251A" stroke="#1d3b29"/>
+<polygon points="64,44 136,44 144,86 130,124 100,138 70,124 56,86" fill="url(#mt)" stroke="#0a0d0b" stroke-width="2"/>
+<polygon points="70,56 130,56 136,84 124,112 100,122 76,112 64,84" fill="#0c100e"/>
+<rect x="68" y="72" width="64" height="9" rx="2" fill="var(--vc)" filter="url(#gl)" style="opacity:var(--vis)"/>
+<path d="M88 100V114M100 100V118M112 100V114" stroke="#3a4a40" stroke-width="3"/>
+<path d="M60 52L100 40L140 52" stroke="#6f8076" fill="none" stroke-width="2"/>
+</g></symbol></defs></svg>
+
+<nav aria-label="Primary"><div class="in">
+<a href="#top" class="logo"><i></i>DOOM</a><span class="stat">SYSTEM ONLINE · EVIDENCE FIRST</span>
+<button id="mb" aria-expanded="false" aria-controls="nl">MENU</button>
+<ul id="nl"><li><a href="#top">HOME</a></li><li><a href="#investigate">INVESTIGATE</a></li><li><a href="#how">HOW IT WORKS</a></li><li><a href="#about">ABOUT</a></li><li><a href="#history">HISTORY</a></li></ul>
+</div><div id="bar"></div></nav>
+
+<main>
+<section id="top"><canvas id="cv" aria-hidden="true"></canvas><div class="ghost" aria-hidden="true">VERIFY</div><div class="fog"></div><div class="floor" aria-hidden="true"></div>
+<div class="beam" data-s="-.1" style="left:22%"></div><div class="beam" data-s="-.18" style="left:48%"></div><div class="beam x" data-s="-.06" style="left:74%"></div>
+<div class="frag" data-s="-.25" style="left:6%;top:24%;--mm:18" aria-hidden="true">CLAIM_042 // UNVERIFIED</div><div class="frag" data-s="-.4" style="left:44%;top:14%;--mm:-12" aria-hidden="true">SOURCE CHECK: PENDING</div><div class="frag x" data-s="-.15" style="left:58%;top:78%;--mm:22" aria-hidden="true">CREDIBILITY SCAN 0x3F</div><div class="frag x" data-s="-.32" style="left:3%;top:70%;--mm:-16" aria-hidden="true">EVIDENCE.LOG</div>
+<div class="hero"><div>
+<h1><span>Truth is not what you see</span><span>It is what you verify</span></h1>
+<p>An AI-assisted investigation platform that examines information, weighs the evidence, and flags news that may be misleading or fabricated.</p>
+<div class="cta"><a class="btn" href="#investigate">INITIATE VERIFICATION</a><a class="btn o" href="#how">HOW IT WORKS</a></div></div>
+<div class="sw"><svg class="sent" role="img" aria-label="DOOM, an armoured sentinel with a glowing green visor"><use href="#sent"/></svg></div></div></section>
+
+<div class="mq" aria-hidden="true"><div><span>QUESTION EVERY CLAIM</span><span>CHECK THE SOURCE</span><span>NOTHING ESCAPES VERIFICATION</span><span>TRUTH UNDER INVESTIGATION</span></div></div>
+<section id="how" aria-label="How it works"><div class="pin"><div class="wrap">
+<div class="st"><div class="ring"></div><svg class="sent" aria-hidden="true"><use href="#sent"/></svg></div>
+<div><div class="steps">
+<div class="step on"><span class="m">STAGE 1</span><h2>Hand over the evidence</h2><p>Drop in a PDF, a screenshot, a document, or paste the claim itself. Nothing else is required.</p></div>
+<div class="step"><span class="m">STAGE 2</span><h2>DOOM investigates</h2><p>Gemini extracts factual claims, searches for independent evidence, and compares sources. Google Fact Check reviews are an additional signal; the ML classifier is supplementary.</p></div>
+<div class="step"><span class="m">STAGE 3</span><h2>Read the verdict</h2><p>Supported, refuted, mixed, or unverified, with the available sources and limitations shown in one report.</p></div>
+</div><div class="dots"><i class="on"></i><i></i><i></i></div></div></div></div></section>
+
+<section id="investigate"><div class="wrap">
+<div class="head2"><h2>Investigation<br>terminal</h2><p>Paste a claim or upload a news document. Gemini checks factual claims against web evidence; Google Fact Check reviews and optional ML signals are shown separately.</p></div>
+<div class="term">
+<div>
+<div id="dz" tabindex="0" role="button" aria-label="Upload evidence. Drop a file or press Enter to browse">
+<div><svg viewBox="0 0 48 48"><path d="M24 34V10M14 20l10-10 10 10M8 38h32"/></svg>
+<h3>DROP YOUR EVIDENCE HERE</h3><p class="m" style="margin-top:8px">Drag and drop your files or browse your device</p>
+<p class="m" style="margin-top:14px">PDF · TXT · DOCX · MD · PNG · JPG · WEBP · up to 10 MB</p></div></div>
+<input type="file" id="fi" class="hid" accept=".pdf,.txt,.docx,.md,.png,.jpg,.jpeg,.webp">
+<div id="fc"><div id="pv"></div><div class="fi"><b id="fn"></b><span class="m" id="fm"></span></div><div class="pb"><i id="pf"></i></div>
+<div class="acts"><button class="btn o s" id="rep">REPLACE</button><button class="btn o s" id="rem">REMOVE</button></div></div>
+<p id="err" role="alert"></p></div>
+<div><label class="m" for="tx">OR PASTE A NEWS STATEMENT / ARTICLE</label>
+<textarea id="tx" placeholder="Paste the claim or article text here (at least 20 characters)…"></textarea>
+<button class="btn" id="go" disabled>GENERATE ANALYSIS</button></div>
+</div></div></section>
+
+<section id="proc" class="hid"><div class="wrap pgrid">
+<div class="scanbox"><svg class="sent scan" aria-hidden="true"><use href="#sent"/></svg></div>
+<div><h2>Investigation<br>in progress</h2><ul class="stl" id="stl" style="margin-top:28px" aria-live="polite"></ul></div></div></section>
+
+<section id="res" class="hid"><div class="wrap vgrid">
+<div class="vst"><svg class="sent" id="vs" role="img" aria-label="DOOM delivering a verdict"><use href="#sent"/></svg></div>
+<div id="rep2"></div></div></section>
+
+<section id="about"><div class="wrap"><div class="head2"><h2>Why DOOM</h2><p>Misinformation spreads faster than corrections. DOOM is the face of a verification workflow: every claim is questioned before it is trusted.</p></div>
+<p class="m">Verdicts are based on retrieved sources. When evidence is missing, the answer is unverified.</p></div></section>
+
+<section id="history"><div class="wrap"><div class="head2"><h2>History</h2><button class="btn o s" id="clr">CLEAR HISTORY</button></div><ul class="hl" id="hl"></ul></div></section>
+</main>
+<footer><span class="logo"><i></i>DOOM</span><span class="m">Automated assessments can be wrong. Check the sources.</span></footer>
+
+<script src="script.js"></script></body></html>

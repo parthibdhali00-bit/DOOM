@@ -1,0 +1,21 @@
+{
+  "status": "training_stopped",
+  "sourceFile": "WELFake_Dataset.csv",
+  "sizeBytes": 206258176,
+  "sha256": "9ce8efc3fca297f3096c4b22444f3a7ed29e0ee576d9f08bedb86a93b39c7b80",
+  "strictParser": "pandas C engine, low_memory=False, on_bad_lines=error",
+  "strictParserError": "EOF inside string starting at row 60727",
+  "diagnosticPythonParser": {
+    "status": "failed_integrity_check",
+    "warnings": [
+      "field larger than field limit",
+      "inconsistent field counts (expected 4 fields but observed 6, 7, 10, 14 and more)",
+      "unexpected end of data around line 60775"
+    ],
+    "partialRowsReturned": 60746,
+    "usedForTraining": false
+  },
+  "trainingPerformed": false,
+  "metricsAvailable": false,
+  "nextStep": "Obtain and validate a complete clean CSV; verify label mapping; rerun ml/train.py with required --label-map."
+}
